@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* ===== ROOT VARIABLES ===== */
+:root {
+  --bg: black;
+  --card: 18 24 34;
+  --muted: 146 160 181;
+  --text: 232 238 249;
+  --brand: 90 200 250;
+  --brand-2: 139 92 246;
+  --radius: 18px;
+}

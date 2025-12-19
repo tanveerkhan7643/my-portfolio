@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tanveer Khan • Frontend Developer</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: "#8b8b8b",
+            card: "#0f172a",
+            brand: "#60a5fa"
+          },
+          boxShadow: {
+            soft: "0 20px 40px rgba(0,0,0,0.35)"
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-bg text-white font-sans">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 w-full bg-gradient-to-r from-gray-800 to-gray-700 shadow z-50">
+  <nav class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+    <h1 class="text-xl font-bold">
+      Tanveer <span class="text-brand">Khan</span>
+    </h1>
+    <ul class="hidden md:flex gap-8 text-sm">
+      <li><a href="#about" class="hover:text-brand">About</a></li>
+      <li><a href="#skills" class="hover:text-brand">Skills</a></li>
+      <li><a href="#projects" class="hover:text-brand">Projects</a></li>
+      <li><a href="#contact" class="hover:text-brand">Contact</a></li>
+      <li>
+        <a href="https://github.com/tanveerkhan7643" target="_blank" class="hover:text-brand">
+          GitHub
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="min-h-screen flex items-center px-6 pt-28">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+    
+    <!-- Left -->
+    <div>
+      <span class="inline-block mb-4 px-4 py-1 rounded-full bg-white/10 text-sm">
+        Freelance Web Developer • Open to Work
+      </span>
+
+      <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
+        I build clean, responsive websites that convert.
+      </h2>
+
+      <p class="text-white/70 mb-8">
+        Frontend-focused developer skilled in HTML, CSS, and JavaScript.
+        Built E-commerce sites, modern portfolios, and to-do apps.
+      </p>
+
+      <div class="flex gap-4">
+        <a href="#contact"
+           class="px-6 py-3 rounded-xl bg-gradient-to-r from-blue-400 to-indigo-500 text-black font-semibold shadow-soft">
+          Hire Me
+        </a>
+
+        <a href="cv.pdf" download
+           class="px-6 py-3 rounded-xl bg-black/60 border border-white/20">
+          Download CV
+        </a>
+      </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="bg-white/20 p-4 rounded-3xl shadow-soft">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe"
+           class="rounded-2xl" alt="Hero Image">
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="px-6 py-24">
+  <h2 class="text-3xl font-bold mb-10">About</h2>
+
+  <div class="grid md:grid-cols-2 gap-8 max-w-7xl mx-auto">
+    <div class="bg-card rounded-3xl p-8 shadow-soft">
+      <p class="text-white/80 leading-relaxed">
+        Hi, I'm Tanveer — a self-taught frontend developer focused on building
+        fast, responsive, accessible websites. I enjoy turning ideas into real
+        products and improving my craft.
+        <br><br>
+        I’m currently seeking <b>work-from-home</b> opportunities and short
+        freelance gigs.
+      </p>
+    </div>
+
+    <div class="bg-card rounded-3xl p-8 shadow-soft">
+      <ul class="space-y-3 text-white/80">
+        <li>• Based in India • Available remotely</li>
+        <li>• Good communication & on-time delivery</li>
+        <li>• Git/GitHub & Netlify deployments</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="px-6 pb-24">
+  <h2 class="text-3xl font-bold mb-10">Skills</h2>
+
+  <div class="max-w-7xl mx-auto grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="skill bg-black py-6 px-6 rounded-2xl flex justify-center items-center">HTML5</div>
+    <div class="skill bg-black py-6 px-6 rounded-2xl flex justify-center items-center">CSS3 / Flexbox / Grid</div>
+    <div class="skill bg-black py-6 px-6 rounded-2xl flex justify-center items-center">JavaScript (ES6)</div>
+    <div class="skill bg-black py-6 px-6 rounded-2xl flex justify-center items-center">Responsive Design</div>
+    <div class="skill bg-black py-6 px-6 rounded-2xl flex justify-center items-center">React.js</div>
+    <div class="skill bg-black py-6 px-6 rounded-2xl flex justify-center items-center">Git & GitHub</div>
+    <div class="skill bg-black py-6 px-6 rounded-2xl flex justify-center items-center">Figma</div>
+    <div class="skill bg-black py-6 px-6 rounded-2xl flex justify-center items-center">WordPress</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="px-6 py-24">
+  <h2 class="text-3xl font-bold mb-10">Projects</h2>
+
+  <div class="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+
+    <!-- Card -->
+    <div class="bg-card rounded-3xl overflow-hidden shadow-soft">
+      <img src="https://images.unsplash.com/photo-1542831371-d531d36971e6" />
+      <div class="p-6">
+        <h3 class="text-xl font-bold mb-2">E-commerce Website</h3>
+        <p class="text-white/70 text-sm mb-4">
+          Product listing, cart & checkout UI.
+        </p>
+        <div class="flex gap-3">
+          <a href="https://github.com/tanveerkhan7643/Electronic-2.git#" class="btn">Live Demo</a>
+          <a href="#https://github.com/tanveerkhan7643/Electronic-2.git" class="btn-outline">Source Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-card rounded-3xl overflow-hidden shadow-soft">
+      <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" />
+      <div class="p-6">
+        <h3 class="text-xl font-bold mb-2">Portfolio Website</h3>
+        <p class="text-white/70 text-sm mb-4">
+          Personal portfolio deployed on Netlify.
+        </p>
+        <div class="flex gap-3">
+          <a href="http://127.0.0.1:3002/index.html#" class="btn">Live Demo</a>
+          <a href="#" class="btn-outline">Source code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-card rounded-3xl overflow-hidden shadow-soft">
+      <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a" />
+      <div class="p-6">
+        <h3 class="text-xl font-bold mb-2">To-Do List App</h3>
+        <p class="text-white/70 text-sm mb-4">
+          Task manager with localStorage.
+        </p>
+        <div class="flex gap-3">
+          <a href="https://github.com/tanveerkhan7643/Allproject.git" class="btn">Live Demo</a>
+          <a href="#" class="btn-outline">Source Code</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="px-6 py-24">
+  <h2 class="text-3xl font-bold mb-10">Contact</h2>
+
+  <div class="bg-card rounded-3xl p-8 max-w-7xl mx-auto shadow-soft">
+    <p class="text-white/70 mb-6">
+      Want to collaborate or hire me? Drop a message.
+    </p>
+
+    <form class="text-black grid md:grid-cols-2 gap-6">
+      <input class="input" placeholder="Your Name">
+      <input class="input" placeholder="Your Email">
+      <textarea class="input  md:col-span-2 h-32" placeholder="Message"></textarea>
+
+      <div class="flex gap-4">
+        <button class="btn">Send Message</button>
+        <a href="mailto:tk3009067@gmail.com" class="btn-outline">Email Me</a>
+        <a href="https://wa.me/919322163980" class="btn-outline">WhatsApp</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="px-6 py-10 flex justify-between max-w-7xl mx-auto text-white/60">
+  <p>© 2025 Tanveer Khan. All rights reserved.</p>
+  <div class="flex gap-4">
+    <a href="https://github.com/tanveerkhan7643">GitHub</a>
+    <a href="https://www.linkedin.com/in/tanveer-khan-29a8b830a/">LinkedIn</a>
+    <a href="#projects">Work Samples</a>
+  </div>
+</footer>
+
+<!-- Utility classes -->
+<style>
+  .skill{
+    @apply bg-white/10 rounded-xl px-6 py-4 text-center;
+  }
+  .btn{
+    @apply px-4 py-2 rounded-xl bg-gradient-to-r from-blue-400 to-indigo-500 text-black font-semibold;
+  }
+  .btn-outline{
+    @apply px-4 py-2 rounded-xl border border-white/20;
+  }
+  .input{
+    @apply bg-black/40 border border-white/20 rounded-xl px-4 py-3 outline-none;
+  }
+</style>
+
+</body>
+</html>
